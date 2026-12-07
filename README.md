@@ -1,5 +1,5 @@
 # Green Transition Dashboard
-
+![Dashboard](docs/screenshots/dashboard.png)
 ▶ **Live demo:** https://black-forest-00789f103.4.azurestaticapps.net
 Fully hosted on Azure, with real routes. Runs in any browser, no installation needed.
 
@@ -16,8 +16,6 @@ This is a multidisciplinary project. We only made the dashboard, other teams mad
 The dashboard is supposed to show KPIs from the inside of the car, such as steering angle, accelerator or braking power, and battery level.
 
 Besides that, a user should be able to navigate to different locations via a map. The user should be able to choose between the fastest and the most eco-friendly route. These routes should also take the regenerative braking of the car into account.
-
-![Dashboard](docs/screenshots/dashboard.png)
 
 Here is the link to the backlogs : https://github.com/users/AbdulZeeshan688/projects/4/views/1
 ---
