@@ -1,6 +1,13 @@
 # Green Transition Dashboard
+This is an EU-funded joint project by LAB and LUT called Electric Mobility Digital Twin. We developed a dashboard inside a Polestar car. The dashboard is made up of two screens: one behind the steering wheel and one as the center console. It is made to be used in a digital twin of the Polestar car.
 
-A web dashboard for an **electric vehicle digital twin**. It shows the car's live state together with its **energy use, battery, range and CO₂ emissions**, and compares routes by how much energy they need.
+This is a multidisciplinary project. We only made the dashboard, other teams made the other components (for example the CARLA team, who work on the steering wheel and the driving simulation).
+
+#Requirements 
+
+The dashboard is supposed to show KPI's from the inside of the car, such as steering angle, gas or breaking power, and battery level.  
+
+Besides that, a user of the system should also be able to navigate to different locations via a map. The user should be able to choose between the fastest and most eco-friendly route. These routes should also take in mind the regenerative breaking of the car. 
 
 Built as a group project for **LAB REDI 2026 (task 3.4)**, part of the **Electric Mobility Digital Twin (EMDT)** project by LAB University of Applied Sciences and LUT University.
 
